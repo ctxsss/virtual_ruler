@@ -1,6 +1,14 @@
 # Virtual Tape Measure · 虚拟卷尺
 
-[English](#english) · [简体中文](#简体中文)
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-388E3C)
+![Fabric client](https://img.shields.io/badge/Fabric-Client%20only-655B50)
+![Java 21](https://img.shields.io/badge/Java-21-E76F00)
+[![MIT License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![Build](https://github.com/ctxsss/virtual_ruler/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/ctxsss/virtual_ruler/actions/workflows/build.yml)
+[![Downloads](https://img.shields.io/github/downloads/ctxsss/virtual_ruler/total)](https://github.com/ctxsss/virtual_ruler/releases)
+[![Stars](https://img.shields.io/github/stars/ctxsss/virtual_ruler)](https://github.com/ctxsss/virtual_ruler/stargazers)
+
+[Download / 下载](https://github.com/ctxsss/virtual_ruler/releases/latest) · [English](#english) · [简体中文](#简体中文)
 
 ## English
 
