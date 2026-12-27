@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.ctxsss.virtual_ruler.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["InteractionMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="294" viewBox="0 0 800 294" role="img" aria-labelledby="title desc">
+  <title id="title">虚拟卷尺 · 含端点尺寸与中心距离</title>
+  <desc id="desc">从坐标零到七共八格。两方块中心相距七米，中点在第四格与第五格的交界。</desc>
+  <rect width="800" height="294" rx="16" fill="#101d29"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="17" fill="#e6eff7">
+    <text x="400" y="37" font-size="20" font-weight="bold">8 格 · 含首尾方块</text>
+    <path d="M80 70V55H720V70" fill="none" stroke="#859cb1" stroke-width="2"/>
+    <path d="M80 84H720V164H80Z M160 84V164M240 84V164M320 84V164M400 84V164M480 84V164M560 84V164M640 84V164" fill="#21384b" stroke="#617689"/>
+    <g stroke-width="3" fill="none">
+      <rect x="80" y="84" width="80" height="80" stroke="#39ff62"/>
+      <rect x="640" y="84" width="80" height="80" stroke="#00deff"/>
+      <path d="M120 124H680" stroke="#00deff"/>
+      <rect x="389" y="113" width="22" height="22" stroke="#ffc523" fill="#21384b"/>
+    </g>
+    <circle cx="120" cy="124" r="5" fill="#39ff62"/><circle cx="680" cy="124" r="5" fill="#00deff"/>
+    <text x="120" y="194" fill="#39ff62">A · X = 0</text>
+    <text x="400" y="194" fill="#ffc523">中点 · X = 3.5</text>
+    <text x="680" y="194" fill="#00deff">B · X = 7</text>
+    <rect x="128" y="222" width="544" height="48" rx="8" fill="#07121b"/>
+    <text x="400" y="252">尺寸: <tspan fill="#39ff62">8×1×1</tspan>　|　距离: <tspan fill="#00deff">7.0m</tspan>　|　中点: <tspan fill="#ffc523">(3.5, 64, 0)</tspan></text>
+  </g>
+</svg>

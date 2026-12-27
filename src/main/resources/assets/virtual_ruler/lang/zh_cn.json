@@ -1,0 +1,9 @@
+{
+  "category.virtual_ruler": "虚拟卷尺",
+  "key.virtual_ruler.toggle": "切换测距模式",
+  "key.virtual_ruler.clear": "清除测距点",
+  "virtual_ruler.on": "虚拟卷尺已开启",
+  "virtual_ruler.off": "虚拟卷尺已关闭",
+  "virtual_ruler.cleared": "测距点已清除",
+  "virtual_ruler.result": "尺寸: %s | 距离: %s | 中点: %s"
+}

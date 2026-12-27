@@ -1,0 +1,9 @@
+{
+  "category.virtual_ruler": "Virtual Tape Measure",
+  "key.virtual_ruler.toggle": "Toggle measuring mode",
+  "key.virtual_ruler.clear": "Clear points",
+  "virtual_ruler.on": "Tape measure enabled",
+  "virtual_ruler.off": "Tape measure disabled",
+  "virtual_ruler.cleared": "Points cleared",
+  "virtual_ruler.result": "Size: %s | Distance: %s | Midpoint: %s"
+}

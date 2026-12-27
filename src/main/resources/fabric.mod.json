@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "virtual_ruler",
+  "version": "${version}",
+  "name": "Virtual Tape Measure",
+  "description": "Client-side block spans, distance and midpoint.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {"client": ["com.ctxsss.virtual_ruler.VirtualTapeMeasureClient"]},
+  "mixins": ["virtual_ruler.mixins.json"],
+  "depends": {
+    "minecraft": "=1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.116.19"
+  }
+}
